@@ -1,16 +1,16 @@
-## Hi there 👋
+# PetsLady
 
-<!--
-**PetsLady/PetsLady** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**The Fun Site for Animal Lovers.**
 
-Here are some ideas to get you started:
+PetsLady is the fun site for animal lovers. Cute pets, smart products, and happy tails.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Visit us
+
+- 🌐 [petslady.com](https://www.petslady.com)
+
+## Contact
+
+- 📧 info@petslady.com
+- 📌 [Pinterest](https://www.pinterest.com/PetsLadyOfficial)
+- 📷 [Instagram](https://www.instagram.com/petslady)
+- 📝 [Tumblr](https://petsslady.tumblr.com)
